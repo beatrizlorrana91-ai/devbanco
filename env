@@ -1,0 +1,6 @@
+DATABASE_URL=postgresql://neondb_owner:npg_z7xdsOlqTC4g@ep-wispy-queen-ah9qhhnn-pooler.c-3.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require0
+SECRET_KEY=npg_z7xdsOlqTC4g
+FLASK_DEBUG=True
+
+
+
